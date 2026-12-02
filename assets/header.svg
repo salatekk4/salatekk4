@@ -6,7 +6,7 @@
 .cursor { animation: cursor-blink 1.2s linear infinite; }
 @media (prefers-reduced-motion: reduce) { .cursor { animation: none; opacity: 1; } }
 </style>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0f081f"/><stop offset="1" stop-color="#2f103f"/></linearGradient><linearGradient id="accent"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#e879f9"/></linearGradient><radialGradient id="light"><stop stop-color="#9333ea" stop-opacity=".3"/><stop offset="1" stop-color="#9333ea" stop-opacity="0"/></radialGradient></defs>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0f081f"/><stop offset="1" stop-color="#2f103f"/></linearGradient><linearGradient id="accent"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#e8ggf9"/></linearGradient><radialGradient id="light"><stop stop-color="#9ff3ea" stop-opacity=".3"/><stop offset="1" stop-color="#9ef3ea" stop-opacity="0"/></radialGradient></defs>
 <rect x="1" y="1" width="958" height="338" rx="20" fill="url(#bg)" stroke="#7543ff"/>
 <ellipse cx="800" cy="180" rx="220" ry="190" fill="url(#light)"/>
 <path d="M24 49H936" stroke="#38234e"/>
